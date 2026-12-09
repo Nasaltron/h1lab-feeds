@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>t</title><item><title>TXSS&lt;img src=x onerror=alert(1)&gt;"&apos;&gt;&lt;svg/onload=alert(2)&gt;</title><link>javascript:alert(3)//XSSLINK</link><description>DXSS&lt;img src=y onerror=alert(4)&gt;&lt;script&gt;alert(5)&lt;/script&gt;</description></item></channel></rss>
